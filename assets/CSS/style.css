@@ -1,0 +1,381 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    scroll-behavior: smooth;
+}
+/* BARRE DE NAVIGATION */
+
+nav{
+    min-height:80px!important;
+    background-color:#4886c7;
+    position:fixed !important;
+    top: 0 !important;
+    width: 100%;
+    z-index: 3 !important;
+}
+/* alert */
+.alerts{
+ position:fixed !important;
+ z-index:1 !important;
+ top: 70px !important;
+ width: 100%;
+}
+/* end alert */
+nav .div1 img{
+   max-width:65px;
+   max-height: 65px;
+} 
+.onglet{
+    font-weight: bolder;
+    /* color:#c03923; */
+    color:white;
+}
+.onglet li{
+    white-space:nowrap;
+}
+.shopp1{
+    position: relative;
+}
+.shopp1 span{
+    display: block;
+    height: 25px;
+    width: 25px;
+    position: absolute;
+    top:-2px;
+    right:-13px;
+    border-radius: 50%;
+    font-size: 0.5em;
+    padding:12px 1px;
+    color: white;
+    font-weight: bolder;
+    text-align: center;
+}
+.div1{
+  width: 25vw; 
+  /* border: 1px solid red; */
+}
+.div3{
+    width: 20vw;
+    cursor: pointer; 
+    box-sizing: border-box;
+    /* border: 1px solid green; */
+}
+.div2{
+    width: 52vw;
+    /* border: 1px solid yellow;                                                                                                             */
+}
+
+/* profil */
+.marron{
+    color: #8b4513 !important;
+}
+.marron:hover{
+  background-color: #8B4513 !important;
+  border: 1px solid #8B4513;
+  transform: scale(1.05) translateY(1.5px); 
+  transition: all 0.5s ease-in-out;
+}
+.profil,.disconnect{
+    position:absolute;
+    top:80px !important;
+    right:60px;
+    animation: translate 3s;
+    width: 40vw !important;
+}
+.fa-user-color{
+    transform: scale(0.85) translateY(-1px) !important;
+}
+.fa-shopping-cart:hover,.fa-search:hover{
+    transform: scale(1.1) translateY(2px) !important; 
+}
+.disconnect h5{
+    word-wrap: break-word;
+}
+.disconnect p button a{
+    color: white;
+    text-decoration: none;
+}
+.lien{
+    text-decoration-line: underline;
+    text-decoration-color: aqua;
+    text-underline-offset:8px;      
+    text-decoration-style:dashed;   /* permet de determiner le style d'un trait */
+    text-decoration-thickness: 5px; /* permet de determiner la l'epaisseur d'un trait */
+}
+
+@keyframes translate {
+     0%{
+        top:60px !important;
+     }    
+}
+
+@media screen and (max-width:920px) {
+     .div2{
+        display: none !important;
+        position:absolute;
+        top:76px !important;
+        left:0;
+        width: 100%;    
+    }
+    .visible{
+        display: inline-block !important;
+    }
+    .burger-active{
+        display: block !important;
+    }
+    .transform:hover{
+    transform: scale(0.8) translate(2px) ;
+    transition: transform 0.1s ease-in-out;
+}
+
+    .onglet{
+        flex-direction: column;
+        background-color:#4886c7;
+        border-radius:6px;
+        padding-bottom: 17px;
+        padding-left: 7px;  
+    }
+    .div1{
+        width: 55vw;
+    }
+    .div3{
+        width: 30vw;
+        padding-left: 7vw;
+    }
+    .div3 div {
+        justify-content: flex-end;
+        /* gap:2px !important; */
+    } 
+    .div3 div .fa-bars {
+       display: inline-block !important;
+    }  
+    .profil,.disconnect{
+        width: 60vw !important;
+    }                                                
+        } 
+ @media screen and (max-width:680px) {
+        .profil,.disconnect{
+        width: 70vw;
+    }   
+    .div1{
+        width: 45vw;
+    }
+    .div3{
+        width: 42vw;
+    }     
+        }
+@media screen and (max-width:470px){
+    .div3 div{
+        gap:20px !important;
+    }
+    .profil,.disconnect{
+        width:90vw !important;
+        right:8px !important;
+    }
+.profil h5,.disconnect h5 {
+ font-size: 1em !important;
+}
+.profil p button a,.disconnect p button a{
+    font-size: 0.7em !important;
+}
+
+     .div1{
+        width: 40vw;
+    }
+    .div3{
+        width: 45vw;
+        margin-top:5px !important;
+    }    
+    .client{
+     font-size: 1em !important;
+     text-shadow: 0.5px 0.5px 0px green;
+
+    } 
+    .tr1{
+        font-size: 0.75em !important;
+    }
+    .div2 ul li a{
+        font-size: 0.75em !important;
+    }
+    .btn-reduction{
+        font-size: 0.75em !important; 
+    }
+    .btn-reduction1{
+       font-size: 1em !important;  
+    }
+    
+}
+
+ @media screen and (max-width:360px) {
+    .profil,.disconnect{
+        width: 90vw !important;
+        right:5px !important;
+    }                 
+    }
+/* FIN BARRE DE NAVIGATION */
+/* MAIN */
+main{
+    position: relative;
+    top:130px !important;
+    /* border:0.0001px solid green; */
+
+}
+/* FOOTER */
+main footer{
+    padding:15px 0 30px 0;
+    min-height: 22vh;
+    /* border: 2px solid magenta; */
+    /* position:relative; */
+}
+main .box-container{
+    display: flex;
+    flex-direction: row;
+    gap:14vw;
+    padding: 0 10px;
+    font-size: 1em;
+}
+.pied{
+ padding: 0 10px;
+  font-size: 1em !important;  
+}
+main .box-container h3{
+     font-size: 1.1em;
+}
+
+@media screen and (max-width:1060px) {
+
+   main .box-container{
+    gap:8vw;
+   
+   
+} 
+}
+@media screen and (max-width:720px){
+    main .box-container{
+    gap:5vw;
+}    
+}
+
+@media screen and (max-width:695px) {
+    main .box-container{
+        flex-direction: column !important;
+        padding-left:30px;
+    }
+}
+/* END FOOTER */
+/* DEBUT INSCRIPTION */
+.row{
+    left:12vw;
+    width: 70%;
+    font-size: 1.2em;
+    font-weight: bolder;
+}
+.forme{
+font-size: 1em;
+font-weight: 100;
+background-color: aliceblue;
+}
+.formes{
+    position:relative;
+    left:12%;
+    top:4vh;
+}
+.compte{
+    font-weight: 100;
+}
+.inscription{
+    font-size: 1.7em;
+    padding: 30px 5px 0 5px;
+    font-weight: bolder;
+    text-align: center;
+}
+.inscription1{
+    font-size: 1.3em;
+    padding: 30px 5px 0 5px;
+    font-weight: bolder;
+    text-align: center;
+}
+.connexion1{
+    position: absolute !important;
+    top:32% !important;   
+}
+@media screen and (max-width:992px) {
+ .row{
+    left: 0 !important;
+    width: 100% !important;
+    font-size: 1em;
+}   
+.formes{
+    left:1% !important;
+    top:4vh !important;
+    width: 100% !important;
+}
+.inscription{
+    font-size: 1em;
+}
+.compte{
+    font-size: 0.9em;
+}
+
+}
+@media screen and (max-width:450px) {
+    .form-select{
+        font-size: 0.8em;
+        width: 100%;
+    }
+
+}
+/* FIN INSCRIPTION */
+
+/*****annexes*******/
+@media screen and (max-width:470px) {
+    .panier-title{
+        font-size: 0.9em !important;
+        font-weight: bolder;
+        text-shadow: 1px 1px 0px rgb(238, 234, 234);
+    }
+    .panier-rien{
+       font-size: 0.8em !important;
+        font-weight: bolder;
+        text-shadow: 1px 1px 0px rgb(238, 234, 234);  
+    }
+    #loader{
+        left: 40% !important;
+    }
+}
+
+#loader{
+    border-radius:50%;
+    border: 5px solid whitesmoke; 
+    border-top:3px groove yellowgreen ;
+    border-bottom: 3px groove yellowgreen;
+    border-top: 2px solid green;
+    animation: spin 7s linear infinite;
+    position: fixed;
+    top:50%;
+    left: 50%;
+    width: 80px;
+    height: 80px;
+}
+@keyframes spin {
+    0%{
+        transform: rotate(0deg);
+    }
+    33.33%{
+        transform: rotate(180deg);
+    }
+    66.66%{
+        transform: rotate(270deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+    
+}
+
+/******fin annexes*****/
+/* END MAIN */

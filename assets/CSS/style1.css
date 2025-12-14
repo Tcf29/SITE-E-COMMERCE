@@ -1,0 +1,514 @@
+/* CORPS DU SITE  */
+/* texte du carousel */
+.carousel-item{position: relative !important;}
+.carousel-item h1{
+    position: absolute ;
+    top:25%;
+    left: 50% ;
+    transform: translate(-50%, -50%) ;
+    color: white ;
+    font-weight: bold ;
+    text-shadow: 0.2px 0.3px 0px white;
+    font-size: 35px ;
+    padding: 10px 20px ;
+    border-radius: 10px ;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+
+.carousel-item h2{
+    position: absolute ;
+    top: 50% ;
+    left: 50% ;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+    color:white;
+    text-shadow: 0.2px 0.3px 0px white;
+    font-size: 25px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+
+/* taille des images du carousel */
+ .carousel-item img {
+    object-fit: cover ;
+    height: 500px ; 
+    /* Adjust height as needed */
+    /* min-height: 400px ; */
+}
+
+#carouselExample {
+    margin-top: -100px ; /* Adjust this value based on your navbar height */
+    position: relative !important;
+}
+
+
+/* blocks d'infos statique du site
+/* Conteneur principal */
+#zone-infos{
+  display: flex ;
+  flex-wrap: wrap ;
+  gap: 20px ;
+  justify-content: space-between ;
+  padding: 40px ;
+  background-color: #f9f9f9 ;
+}
+
+/* Boîte individuelle */
+.bloc-infos{
+  flex: 1 1 calc(50% - 20px) ;
+  background-color: #fff ;
+  border-radius: 12px ;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) ;
+  padding: 30px ;
+  text-align: center ;
+  transition: transform 0.3s ease ;
+}
+
+.bloc-infos:hover {
+  transform: translateY(-5px) ;
+  background-color: #f0eaea ;
+}
+
+/* Icône */
+.bloc-infos i{
+  font-size: 40px ;
+  color: #0078D7 ; /* Couleur principale du site */
+  margin-bottom: 15px ;
+  transition: color 0.3s ease ;
+}
+
+.bloc-infos:hover i{
+  color: #db6605 ; /* Couleur au survol */
+}
+
+/* Titre */
+.bloc-infos h1 {
+  font-size: 25px ;
+  font-weight: 600 ;
+  margin-bottom: 10px ;
+  color: #333 ;
+}
+
+/* Paragraphe */
+.bloc-infos p{
+  font-size: 20px ;
+  color: #666 ;
+  line-height: 1.5 ;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .bloc-infos{
+    flex: 1 1 100% ;
+  }
+} 
+
+/* style de la section promotionnelle  */
+.promo-section {
+     background: #f8f9fa ;
+    border-radius: 10px ;
+    padding: 20px ;
+    margin-top: 40px ;
+}
+
+/* style des cartes de la section promotionnelle */
+.promo-card {
+     width: 250px ;
+    padding: 15px ;
+    height: 450px ;
+    text-align: center ;
+    background: white ;
+    border-radius: 8px ;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1) ;       
+}
+
+/* images des cartes de la section promotionnelle  */
+.promo-card img {
+    width: 100% ;
+    height: 250px ;
+    object-fit: cover ;
+     border-radius: 5px ;
+}
+
+.promo-card h5 {
+    margin: 15px 0 10px ;
+    font-size: 18px ;
+    color: #333 ;
+}
+
+/* ancien prix barré  */
+.old-price {
+    text-decoration: line-through ;
+    color: #6c757d ;
+}
+
+/* nouveau prix en rouge  */
+.new-price {
+    color: #dc3545 ;
+    font-weight: bold ;
+}
+
+/* style de la section nouveautés */
+.new-section {
+    background: #f8f9fa ;
+    border-radius: 10px ;
+    padding: 20px ;
+    margin-top: 40px ;
+}
+
+/* cartes de la section nouveautés */
+.new-card {
+     width: 250px ;
+    padding: 15px ;
+    height: 450px ;
+    text-align: center ;
+    background: white ;
+    border-radius: 8px ;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1) ;       
+}
+
+/* images des cartes de la section nouveautés */
+.new-card img {
+    width: 100% ;
+    height: 250px ;
+    object-fit: cover ;
+     border-radius: 5px ;
+     padding-top: 35px ;
+}
+
+/* lien a sans style  */
+.new-card a {
+    text-decoration: none ;
+    color: inherit ;
+}
+
+.promo-card a {
+    text-decoration: none ;
+    color: inherit ;
+}
+
+.card a {
+    text-decoration: none ;
+    color: inherit ;
+}
+
+.new-card h5 {
+    margin: 15px 0 10px ;
+    font-size: 18px ;
+    color: #333 ;
+}
+
+/* icone new  */
+.new-card h6 {
+    position: absolute ;
+    color: white ;
+    background-color: red ;
+    font-weight: bold ;
+    font-size: 15px ;
+    padding: 5px 10px ;
+    border-radius: 5px ;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+}
+/* FIN SECTION */
+/* END MAIN */
+
+/* styles du catalogue informatique  */
+.Informatique{
+     height:500px;
+    /* border: 2px solid blue ; */
+    margin-top: -60px ;
+    background-image: url('../IMAGE/bg.jpg') ;
+    background-size: cover ;
+    background-position: center ;
+    background-repeat: no-repeat ;
+    display: flex;
+     flex-direction: column;
+     justify-content: center ;
+     align-items: center;
+       opacity:0.9;
+}
+
+.infos{ 
+    text-align: center;
+    color:white;
+    padding: 0px 10px;
+}
+.infos h1,.infos h2{
+    color: white;
+    font-weight: 600;
+    
+    /* text-shadow:0.7px 0.8px 0px white; */
+}
+
+/* style du catalogue tv et audio  */
+.tv-audio{
+    height: 500px ;
+    margin-top: -60px ;
+    background-image: url('../IMAGE/bg3.jpg') ;
+    background-size: cover ;
+    background-position: center ;
+    background-repeat: no-repeat ;
+     display: flex;
+     flex-direction: column;
+     justify-content: center ;
+     align-items: center;
+     opacity:0.9;
+}
+
+/* style du catalogue telephone et accessoires  */
+.phone-acc{
+    height:500px ;
+    margin-top: -60px ;
+    background-image: url('../IMAGE/bg4.jpg') ;
+    background-size: cover ;
+    background-position: center ;
+    background-repeat: no-repeat ;
+     display: flex;
+     flex-direction: column;
+     justify-content: center ;
+     align-items: center;
+       opacity:0.9;
+}
+
+/* style du catalogue electromenager   */
+.electromenager{
+    height: 500px ;
+    margin-top: -60px ;
+    background-image: url('../IMAGE/image4.jpg') ;
+    background-size: cover ;
+    background-position: center ;
+    background-repeat: no-repeat ;
+     display: flex;
+    flex-direction: column;
+    justify-content: center ;
+    align-items: center;
+      opacity:0.9;
+}
+
+/* bouton fleche du background du catalogue informatique  */
+ /* .fleche{
+    margin-top:50px ;
+    border-radius: 50% ;
+    font-size: 30px ;
+    background-color: #f0eaea ;
+    color: #8b4513 ;
+    height: 70px ;
+    width: 70px ;
+    padding: 20px 25px ;
+} */
+
+/* grille des produits du catalogue informatique  */
+.section-card{
+    background: #f8f9fa ;
+    border-radius: 10px ;
+    padding: 20px ;
+    margin-top: 40px ;
+}
+
+/* espacement entre les cartes   */
+.cards{
+    display: flex ;
+    gap: 30px ;
+    justify-content: center !important;
+    flex-wrap: wrap;
+    padding: 10px 10px;
+}
+
+/* cartes des produits du catalogue informatique  */
+.card {
+    width: 275px ;
+    padding: 15px ;
+    min-height: 450px ;
+    text-align: center ;
+    background: white ;
+    border-radius: 8px ;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1) ;       
+}
+   
+.card img {
+    width: 100% ;
+    height: 250px ;
+    object-fit: cover ;
+     border-radius: 5px ;
+     padding-top: 20px ;
+}
+
+.card h5 {
+    margin: 15px 0 10px ;
+    font-size: 18px ;
+    color: #333 ;
+}
+
+/* boutons des cartes des produits du catalogue informatique   */
+ .card .btne{
+    margin:auto !important;
+    display: block;
+    margin-top:15px !important;
+    background-color: rgb(60, 60, 212) ;
+    border:1px solid blue ;
+    min-width: 180px ;
+    color: white ;
+    font-weight: bold ;
+    /* margin-left: 20px ; */
+    border-radius: 5px ;
+    padding: 10px;
+}
+
+/* bouton ajouter au panier au survol  */
+.card .btne:hover{
+    background-color: blue ;
+    transform: scale(1.05) ;
+    transition: all 0.3s ease-in-out ;
+}
+
+/* cartes au survol  */
+.card:hover {
+    transform: translateY(-15px) ;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2) ;
+    transition: all 0.3s ease-in-out ;
+    cursor: pointer ;
+    background-color: #f0eaea ;
+}
+
+
+
+
+/* formulaire de connexion et d'inscription  
+.form-container {
+      background-color: white ;
+      border-radius: 10px ;
+      padding: 30px ;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1) ;
+      max-width: 600px ;
+      width: 100% ;
+    }
+    .form-title {
+      text-align: center ;
+      margin-bottom: 25px ;
+      font-weight: bold ;
+      color: #333 ;
+    }
+    .form-check-label {
+      margin-left: 5px ;
+    } */
+
+    /* Responsive additions (to be appended) */
+
+/* Large desktops */
+/* @media screen and (max-width:1200px) {
+    .carousel-item img { height: 650px;} 
+     .carousel-item h1 { font-size: 48px; top:18%; }
+    .carousel-item h2 { font-size: 30px; top:62%; left:50%; }
+    .promo-card, .new-card { width: 320px; height: auto; }
+    .card { width: 220px; }
+    #zone-infos { padding: 32px;}
+} */
+
+/* Medium screens / tablets */
+@media screen and  (max-width:992px) {
+    .carousel-item img { height: 450px ; }
+    .carousel-item h1 { font-size: 30px; top:20%; }
+    .carousel-item h2 { font-size: 20px ; left:50% ; }
+    .bloc-infos { flex: 1 1 calc(50% - 16px) ; padding: 24px ; }
+    .card{width: 265px;}
+    .cards { gap: 20px ;}
+    .section-card, .promo-section, .new-section { padding: 16px ; }
+    .Informatique { height: 400px; margin-top: -60px ; background-position: center; }
+    .tv-audio{height: 400px ; margin-top: -60px ; background-position: center; }
+    .phone-acc{ height: 400px; margin-top: -60px ; background-position: center ; }
+    .electromenager{ height: 400px ; margin-top: -60px ; background-position:center !important ;}
+    .infos h1{font-size: 1.7em;}
+    .infos h2{font-size: 1.4em;}
+}
+
+/* Small tablets / large phones */
+@media screen and (max-width:865px) {
+    /* main { top: 20vh; } */
+    .carousel-item img { height: 400px ; }
+    .carousel-item h1 { font-size: 25px ; left:50% ; top:20% ; transform: translate(-50%,-50%) ; padding:8px 16px ; }
+    .carousel-item h2 { font-size: 18px ; left:50% ; top:62% ; transform: translate(-50%,-50%) ; padding:6px 14px ; }
+    .bloc-infos { flex: 1 1 100% ; margin-bottom: 12px ; }
+    .promo-card, .new-card, .card { width: calc(50% - 12px) ; height: auto ; }
+    .cards { justify-content: center ; }
+    .promo-card img, .new-card img, .card img { height: 220px ; }
+    .shop span { top:-14px ; right:-10px ; height:22px ; width:22px ; padding:8px 0 ; font-size:0.6em ; }
+    .informatique{height: 350px;}
+    .tv-audio{height: 350px;  }
+    .phone-acc{ height: 350px; }
+    .electromenager{ height: 350px ;}
+    .infos h1{font-size: 1.5em;}
+    .infos h2{font-size: 1.2em;}
+}
+
+/* Phones */
+@media screen and (max-width:580px) {
+    .carousel-item img { height: 320px; }
+    .carousel-item h1 { 
+    font-size: 18px; 
+    top:25%; 
+    padding:6px 12px; 
+    position: absolute;
+    left: 50% ;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+    .carousel-item h2 { font-size: 14px; top:55%; padding:5px 10px; }
+    .promo-card, .new-card, .card { width: 100%; margin-bottom:16px; }
+    .cards { gap: 14px; flex-direction: column; align-items:center; }
+    #zone-infos { padding: 10px ; }
+    .bloc-infos h1 { font-size: 20px ; }  
+    .bloc-infos p { font-size: 16px ; }
+    .card .btne { width: 120px ; margin-left: calc(50% - 60px) ; }
+    .fleche { margin-top: 120px ; height:56px ; width:56px ; font-size:15px ; padding:10px ; }
+     .Informatique{min-height:260px !important; max-width:500px !important;}
+    .tv-audio{height: 260px;  }
+    .phone-acc{ height: 260px; }
+    .electromenager{ height: 260px ;}
+    .infos h1{font-size: 1.3em;}
+    .infos h2{font-size: 1.1em;}
+}
+
+/* Very small phones */
+@media screen and (max-width:430px) {
+    .carousel-item img { height:220px; }
+    .carousel-item h1 { font-size: 16px ; display: none;}
+    .carousel-item h2 { font-size: 12px ; display: none;}
+    .promo-card img, .new-card img, .card img { height: 180px ; }
+    .promo-card, .new-card, .card { padding: 12px ; border-radius: 6px ; }
+    .bloc-infos { padding: 18px 12px ; }
+    .shop span { top:-12px ; right:-8px ; height:20px ; width:20px ; padding:6px 0 ; font-size:0.55em ; }
+    .Informatique{height: 220px !important;}
+    .tv-audio{height: 220px;  }
+    .phone-acc{ height: 220px; }
+    .electromenager{ height: 220px ;}
+    .infos h1{font-size: 1.1em;}
+    .infos h2{font-size: 1em;}
+}
+
+/* Extra small */
+@media screen and (max-width:360px) {
+    .carousel-item img { height: 200px ; }
+    .carousel-item h1 { font-size: 14px ; top:30% ; }
+    .carousel-item h2 { font-size: 10px ; top:65% ; }
+    .promo-card h5, .new-card h5, .card h5 { font-size: 14px ; }
+    .bloc-infos h1 { font-size: 18px ; }
+    .bloc-infos p { font-size: 15px ; }
+    .Informatique { margin-top: -53px ; background-position: center ; height: 200px; }
+     .tv-audio{ margin-top: -53px ; background-position: center ;  height: 200px;}
+     .phone-acc{ margin-top: -53px ; background-position: center ; height: 200px;}
+     .electromenager{ margin-top: -53px ; background-position: center ; height: 200px;}
+    .infos h1{font-size: 0.9em !important;}
+    .infos h2{font-size: 0.8em !important;}
+     
+}
+
+/* Utility tweaks to ensure smooth resizing */
+.promo-card, .new-card, .card, .bloc-infos {
+    box-sizing: border-box ;
+    min-width: 0 ; /* prevent overflow in flex children */
+}
+
